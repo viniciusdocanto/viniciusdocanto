@@ -23,7 +23,7 @@ Profissional com sólida experiência em desenvolvimento web iniciada em 2007, a
 
 <p align="left">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=viniciusdocanto&show_icons=true&theme=monokai&locale=pt-br"
+    src="https://github-stats-extended.vercel.app/api?username=viniciusdocanto&show_icons=true&count_private=true&theme=monokai&locale=pt-br"
     width="420"
   />
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
